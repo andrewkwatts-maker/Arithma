@@ -23,12 +23,14 @@
 //! - [`root_finding`] — bisection / Newton-Raphson / secant.
 
 pub mod critical_points;
+pub mod detail_density;
 pub mod interval_analysis;
 pub mod methods;
 pub mod precise_interval;
 pub mod root_finding;
 
 pub use critical_points::{ArithmaCriticalPoint, ArithmaCriticalPointKind};
+pub use detail_density::{detail_density, Density};
 pub use interval_analysis::ArithmaInterval;
 pub use methods::{solve_with_method, ArithmaNumericalMethod};
 pub use crate::rational::Rational;
