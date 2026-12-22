@@ -1,10 +1,8 @@
 name: CI
 
+# By hand only, to save Actions minutes: Actions tab > Run workflow.
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   # The Rust core carries the great majority of this project's tests, and
